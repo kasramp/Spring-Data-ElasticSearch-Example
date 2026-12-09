@@ -1,4 +1,4 @@
-# Spring Data Elasticsearch Example with Spring Boot 3 and ElasticSearch 8
+# Spring Data Elasticsearch Example with Spring Boot 4 and ElasticSearch 9
 
 ## Introduction
 
@@ -17,9 +17,9 @@ For this example, we created a Book controller that allows doing the following o
 
 ## How to run
 
-### Spring Boot 3.1
+### Spring Boot 3.1 and later
 
-Since this project uses Spring Boot 3.1, all you need to do is to run the application:
+Since this project uses Spring Boot 4.2, all you need to do is to run the application:
 
 ```bash
 $ ./mvnw spring-boot:run
@@ -28,6 +28,8 @@ $ ./mvnw spring-boot:run
 Spring Boot automatically detects the `docker-compose` file and starts the Elasticsearch container.
 
 ### Spring Boot 3.0 and prior
+
+Older versions of this example (Spring Boot 2.1.4 with Elasticsearch 6.4.3, Spring Boot 3.2.1 with Elasticsearch 8.11.3) are available on the [releases page](https://github.com/kasramp/Spring-Data-ElasticSearch-Example/releases).
 
 The older version of this project uses Spring Boot 3.0 which does not have Spring Boot Docker Compose integration.
 
