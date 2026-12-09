@@ -1,6 +1,6 @@
 services:
   elasticsearch:
-    image: elasticsearch:8.11.3
+    image: elasticsearch:9.5.7
     container_name: elasticsearch
     ports:
       - "9200:9200"

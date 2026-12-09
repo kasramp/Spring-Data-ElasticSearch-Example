@@ -15,7 +15,7 @@ public class SwaggerConfig {
     public OpenAPI apiInfo() {
         return new OpenAPI().info(new Info().title("Spring Data Elasticsearch example")
             .description("Spring Data Elasticsearch example with Testcontainers")
-            .version("v0.0.2")
+            .version("v0.0.3")
             .contact(getContactDetails())
             .license(getLicenseDetails()));
     }
